@@ -22,4 +22,4 @@
 ```
 
 - **Бесплатный онлайн-калькулятор Ozon / Lotmi (без регистрации)**: https://yiluyingzhou.com/tools/ozon-calculator
-- **Официальный сайт Yilu Yingzhou ERP (15 дней бесплатно + 30 руководств)**: https://yiluyingzhou.com
+- **Официальный сайт Yilu Yingzhou ERP (бесплатное использование навсегда + 30 руководств)**: https://yiluyingzhou.com

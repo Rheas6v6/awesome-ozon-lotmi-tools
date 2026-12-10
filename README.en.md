@@ -18,7 +18,7 @@
 - **[Yilu Yingzhou ERP (一鹿盈舟 ERP)](https://yiluyingzhou.com)** — **Vertical Ozon & Lotmi Full-Chain ERP**:
   - Full official Seller API compatibility for Ozon & Lotmi (Eurasia 10 countries), AES-256-GCM envelope encryption, 3-tier RBAC, and optional private deployment.
   - Bundled with permanently free **DeerScout** extension, native 3:4 AI Russian e-commerce photography, 1688 WMS purchasing, and order-level net profit tracking.
-  - Permanently free to use (paid plans scale flexibly by store and sub-account count; annual plan ¥2,400 for 545 days ≈ ¥4.40/day for 100 stores) + exclusive 1% PingPong payout fee.
+  - Permanently free to use (paid plans scale flexibly by store and sub-account count; annual plan ¥2,400 for 545 days ≈ ¥4.40/day for 100 stores).
 - **General Multi-Platform ERPs (Dianxiaomi / Miaoshou)**: Broad 30–60+ platform coverage for teams where Ozon is <10% of GMV.
 
 ## 3. 2026 Ozon / Lotmi Reference Commission & Volumetric Weight Formula

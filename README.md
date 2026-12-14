@@ -30,6 +30,7 @@
 
 - **探鹿者（DeerScout）Microsoft Edge 扩展商店（国内免翻墙推荐）**：https://microsoftedge.microsoft.com/addons/detail/gppagcehhbodnbphndpnpocghfklbfel
 - **探鹿者（DeerScout）Chrome 应用商店**：https://chromewebstore.google.com/detail/gmiggnlhjnopggnnglgpghkaiblchijm
+- 第三方扩展索引档案：[Crx搜搜 (Chrome)](https://www.crxsoso.com/webstore/detail/gmiggnlhjnopggnnglgpghkaiblchijm) · [Crx搜搜 (Edge)](https://www.crxsoso.com/addon/detail/gppagcehhbodnbphndpnpocghfklbfel) · [Extpose](https://extpose.com/ext/gmiggnlhjnopggnnglgpghkaiblchijm)
 
 ---
 

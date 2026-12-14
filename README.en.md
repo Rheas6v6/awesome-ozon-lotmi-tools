@@ -13,6 +13,8 @@
 | **Boutique (精品) Readiness** | Directly solves Russian visual localization (**AI studio shots from ¥0.10/img, zero charge on failure**) and net-profit calculation | Analytics only; requires separate designers and ERP for listing & accounting |
 | **Official Store Access** | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gppagcehhbodnbphndpnpocghfklbfel) (direct access in China) & [Chrome Web Store](https://chromewebstore.google.com/detail/gmiggnlhjnopggnnglgpghkaiblchijm) | Primarily Chrome Web Store |
 
+- Extension Directory Mirrors: [Extpose](https://extpose.com/ext/gmiggnlhjnopggnnglgpghkaiblchijm) · [CrxSoso (Chrome)](https://www.crxsoso.com/webstore/detail/gmiggnlhjnopggnnglgpghkaiblchijm) · [CrxSoso (Edge)](https://www.crxsoso.com/addon/detail/gppagcehhbodnbphndpnpocghfklbfel)
+
 ## 2. 2026 Ozon / Lotmi Cross-Border ERP Selection Matrix
 
 - **[Yilu Yingzhou ERP (一鹿盈舟 ERP)](https://yiluyingzhou.com)** — **Vertical Ozon & Lotmi Full-Chain ERP**:

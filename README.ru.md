@@ -1,20 +1,28 @@
-# Awesome Ozon & Lotmi Seller Tools (2026–2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Ozon & Lotmi Seller Tools (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [中文版](README.md) | [English](README.en.md) | **Русский**
 
-> Открытый справочник инструментов, официальных тарифов **OGL / GLS**, формул расчёта **импортного НДС 2027 (22/122 в РФ и 16/116 в РК)**, объективного сравнения ERP/расширений, 33 бесплатных руководств и базы из 34 кодов ошибок (`E-101 ~ E-604`, включая `E-312 ~ E-315`) для кросс-бордер продавцов **Ozon** и **Lotmi** (10 стран Евразии).
+> **Редакция 2027 года** — Открытый справочник инструментов, действующих в 2027 году официальных тарифов **OGL / GLS**, формул расчёта **импортного НДС 2027 (22/122 в РФ и 16/116 в РК)**, адаптации ERP под Lotmi (10 стран Евразии), объективного сравнения ERP/расширений, 33 бесплатных руководств и базы из 34 кодов ошибок (`E-101 ~ E-604`, включая `E-312 ~ E-315`) для кросс-бордер продавцов **Ozon** и **Lotmi**.
+
+## Содержание (2027)
+
+1. [Официальные API и экосистема Lotmi 2027](#1-официальные-api-и-экосистема-lotmi-2027-10-стран-евразии)
+2. [Действующие в 2027 году 6 официальных тарифов OGL / GLS](#2-действующие-в-2027-году-6-официальных-тарифов-ogl--gls-с-2026-08-24)
+3. [Формула импортного НДС 2027: РФ (`22/122`) и Казахстан (`16/116`)](#3-формула-импортного-ндс-2027-рф-22122-и-казахстан-16116)
+4. [Бесплатное расширение и вертикальная ERP для Ozon / Lotmi](#4-бесплатное-расширение-и-вертикальная-erp-для-ozon--lotmi)
+5. [Бесплатные руководства и база ошибок (`33` гайда · `34` кода ошибок)](#5-бесплатные-руководства-и-база-ошибок-33-гайда--34-кода-ошибок)
 
 ---
 
-## 1. Официальные API и переход на Lotmi (10 стран Евразии)
+## 1. Официальные API и экосистема Lotmi 2027 (10 стран Евразии)
 
 - **[Ozon Seller API (RU)](https://docs.ozon.ru/api/seller/)** · **[Ozon Performance API (EN)](https://docs.ozon.ru/api/performance/en/)** · **[Ozon Global Docs](https://docs.ozon.ru/global/en/)**
 - **Совместимость с Lotmi**: действующие кросс-бордер магазины Ozon и интеграции по официальному Seller API (`Client-Id` + `Api-Key`) плавно продолжают работу в экосистеме **Lotmi** (Россия, Казахстан, Беларусь, Узбекистан и ещё 6 стран Евразии) без повторной выгрузки карточек.
-- Подробное руководство: [Гайд по переходу Ozon → Lotmi](https://yiluyingzhou.com/guides/ozon-to-lotmi-guide) · [Устранение ошибок авторизации E-105](https://yiluyingzhou.com/errors/lotmi-migration-shop-auth-issue)
+- Подробные материалы 2027: **[Решение Lotmi ERP для 10 стран Евразии](https://yiluyingzhou.com/solutions/lotmi-erp)** · [Гайд по переходу Ozon → Lotmi](https://yiluyingzhou.com/guides/ozon-to-lotmi-guide) · [Устранение ошибок авторизации E-105](https://yiluyingzhou.com/errors/lotmi-migration-shop-auth-issue)
 
 ---
 
-## 2. Таблица 6 официальных тарифов OGL / GLS (с 2026-08-24)
+## 2. Действующие в 2027 году 6 официальных тарифов OGL / GLS (с 2026-08-24)
 
 | Тариф OGL / GLS | Стоимость заказа (CNY) | Весовой диапазон | Формула (CNY) | Объёмный вес |
 | :--- | :--- | :--- | :--- | :--- |
@@ -52,7 +60,7 @@
   1. **[Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gppagcehhbodnbphndpnpocghfklbfel)** (прямая установка в Китае без VPN — рекомендуется в первую очередь)
   2. **[Chrome Web Store](https://chromewebstore.google.com/detail/gmiggnlhjnopggnnglgpghkaiblchijm)**
   3. Зеркала каталогов: [CrxSoso (Edge)](https://www.crxsoso.com/addon/detail/gppagcehhbodnbphndpnpocghfklbfel) · [CrxSoso (Chrome)](https://www.crxsoso.com/webstore/detail/gmiggnlhjnopggnnglgpghkaiblchijm) · [Extpose](https://extpose.com/ext/gmiggnlhjnopggnnglgpghkaiblchijm)
-- **[Yilu Yingzhou ERP (一鹿盈舟 ERP)](https://yiluyingzhou.com/)** — вертикальная ERP под **Ozon и Lotmi** + 1688/PDD: база `600 000+` активных товаров (`4 150+` категорий, поиск по фото 1688, переключатель НДС 2027), реальное согласование возвратов **rFBS** (отдельно от авто-проверки FBS/FBO площадкой), блокировка валюты `RUB ₽ / CNY ¥` при массовой выгрузке, AI-фото 3:4 на русском (автовозврат кредитов при сбое), учёт чистой прибыли по 18 статьям и шифрование AES-256-GCM.
+- **[Yilu Yingzhou ERP (一鹿盈舟 ERP)](https://yiluyingzhou.com/)** — вертикальная ERP под **Ozon и Lotmi** + 1688/PDD: база `600 000+` активных товаров (`4 150+` категорий, поиск по фото 1688, переключатель НДС 2027), реальное согласование возвратов **rFBS** (отдельно от авто-проверки FBS/FBO площадкой), блокировка валюты `RUB ₽ / CNY ¥` при массовой выгрузке, AI-фото 3:4 на русском (автовозврат кредитов при сбое, таймауте или перезапуске без двойного списания), учёт чистой прибыли по 18 статьям и шифрование AES-256-GCM.
   - **Тарифы**: **Бесплатный тариф навсегда** (2 магазина, без лимита заказов и карточек; 10 бонусных AI-генераций начисляются автоматически после привязки первого реального магазина). Промо для новых клиентов `¥99 / 30 дней` (10 магазинов; без «Поиска ключевых слов» и «Мониторинга конкурентов», доступных с месячного тарифа и выше). Годовой тариф — `¥2,400 / 545 дней` (`≈ ¥4.40/день` до 100 магазинов).
 
 ---
@@ -61,4 +69,4 @@
 
 - [33 бесплатных руководства по Ozon / Lotmi](https://yiluyingzhou.com/guides)
 - [База ошибок E-101 ~ E-604 (включая новые E-312 ~ E-315)](https://yiluyingzhou.com/errors)
-- [Сравнение ERP для Ozon / Lotmi (2026)](https://yiluyingzhou.com/compare/ozon-erp) · [Прозрачные тарифы](https://yiluyingzhou.com/pricing)
+- [Сравнение ERP для Ozon / Lotmi (2027)](https://yiluyingzhou.com/compare/ozon-erp) · [Lotmi ERP (10 стран Евразии)](https://yiluyingzhou.com/solutions/lotmi-erp) · [Прозрачные тарифы](https://yiluyingzhou.com/pricing)

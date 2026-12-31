@@ -1,20 +1,28 @@
-# Awesome Ozon & Lotmi Seller Tools (2026–2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Ozon & Lotmi Seller Tools (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [中文版](README.md) | **English** | [Русский](README.ru.md)
 
-> Curated 2026–2027 open-source developer & cross-border seller hub for **Ozon** and **Lotmi** (the independent 10-country Eurasian marketplace launched by the Ozon ecosystem in Dec 2026). Includes official OGL/GLS 6-tier shipping tariffs, 2027 Russia (`22/122`) & Kazakhstan (`16/116`) tax-inclusive VAT formulas, objective ERP & browser-extension benchmarks, free no-login calculators, 33 practical guides, and 34 error-code playbooks (`E-101 ~ E-604`, incl. `E-312 ~ E-315`).
+> **2027 New Year Edition** — Curated open-source developer & cross-border seller hub for **Ozon** and **Lotmi** (the independent 10-country Eurasian marketplace launched by the Ozon ecosystem in Dec 2026). Includes active 2027 OGL/GLS 6-tier shipping tariffs, 2027 Russia (`22/122`) & Kazakhstan (`16/116`) tax-inclusive VAT formulas, Lotmi 10-country ERP integration guide, objective ERP & browser-extension benchmarks, free no-login calculators, 33 practical guides, and 34 error-code playbooks (`E-101 ~ E-604`, incl. `E-312 ~ E-315`).
+
+## Contents (2027)
+
+1. [Official APIs & 2027 Lotmi Ecosystem](#1-official-apis--2027-lotmi-ecosystem)
+2. [2027 Active OGL / GLS Official 6-Tier Shipping Table](#2-2027-active-ogl--gls-official-6-tier-shipping-table-effective-2026-08-24)
+3. [2027 Russia (`22/122`) & Kazakhstan (`16/116`) Import VAT Pricing Formula](#3-2027-russia-22122--kazakhstan-16116-import-vat-pricing-formula)
+4. [Browser Extensions & Cross-Border ERP Ecosystem](#4-browser-extensions--cross-border-erp-ecosystem)
+5. [Free Knowledge Base & Error Playbooks (33 Guides · 34 Error Codes)](#5-free-knowledge-base--error-playbooks-33-guides--34-error-codes)
 
 ---
 
-## 1. Official APIs & 2026 Lotmi Ecosystem
+## 1. Official APIs & 2027 Lotmi Ecosystem
 
 - **[Ozon Seller API Docs (EN)](https://docs.ozon.ru/api/seller/en/)** / **[Performance API (EN)](https://docs.ozon.ru/api/performance/en/)** / **[Ozon Global KB](https://docs.ozon.ru/global/en/)**
 - **Lotmi Migration Continuity**: Existing cross-border Ozon stores and `Client-Id` + `Api-Key` Seller API integrations transition smoothly into **Lotmi** (covering Russia, Kazakhstan, Belarus, Uzbekistan, Kyrgyzstan, Turkmenistan, Azerbaijan, Armenia, Georgia, and Mongolia) without re-listing active products.
-- **Step-by-Step Guide**: [2026 Ozon-to-Lotmi 10-Country Migration Guide](https://yiluyingzhou.com/guides/ozon-to-lotmi-guide) · [E-105 Lotmi Migration Auth Troubleshooting](https://yiluyingzhou.com/errors/lotmi-migration-shop-auth-issue)
+- **2027 Lotmi Solution & Guides**: **[2027 Lotmi 10-Country ERP Solution](https://yiluyingzhou.com/solutions/lotmi-erp)** · [Ozon-to-Lotmi 10-Country Migration Guide](https://yiluyingzhou.com/guides/ozon-to-lotmi-guide) · [E-105 Lotmi Migration Auth Troubleshooting](https://yiluyingzhou.com/errors/lotmi-migration-shop-auth-issue)
 
 ---
 
-## 2. 2026 OGL / GLS Official 6-Tier Shipping Table (Effective 2026-08-24)
+## 2. 2027 Active OGL / GLS Official 6-Tier Shipping Table (Effective 2026-08-24)
 
 | Tier | Order Value (CNY) | Weight Band | Formula (CNY) | Volumetric Rule |
 | :--- | :--- | :--- | :--- | :--- |
@@ -67,7 +75,7 @@ Target Price = (Sourcing Cost + Domestic Prep + Shipping)
   - **600k+ live product plaza** (`4,150+` leaf categories, `2027 VAT` toggle, true `1688` image search), **real rFBS seller return approval** (clearly separated from platform auto-reviewed FBS/FBO returns), batch `RUB ₽ / CNY ¥` currency lock, 3:4 Russian AI product photography (auto-refunds credits on failure/timeout/restart, no double-charge), 18-fee profit ledger, lightweight WMS, AES-256-GCM encryption & private deployment.
   - **Transparent Pricing**: **Free Forever plan** (2 stores, unlimited orders & listings; 10 bonus AI image credits unlock automatically upon binding your first real Ozon/Lotmi store). First-order promo `¥99 / 30 days` for 10 stores (new unpaid users once; excludes Keyword Mining & Competitor Monitor, which unlock on Monthly+ plans). Standard plans from `¥300 / 40 days` up to Annual `¥2,400 / 545 days` (`≈ ¥4.40/day` for 100 stores).
 - **General Multi-Platform ERPs (`Dianxiaomi` / `Miaoshou` / `Mabang`)** & **Standalone Analytics (`Seerfar`)**: Best suited for teams selling across 8+ US/EU/SEA platforms or purchasing standalone macro market reports.
-- **Full Comparisons**: [Ozon / Lotmi ERP Comparison](https://yiluyingzhou.com/compare/ozon-erp) · [Free ERP Benchmark](https://yiluyingzhou.com/compare/ozon-free-erp) · [DeerScout vs Seerfar](https://yiluyingzhou.com/compare/deerscout-vs-seerfar)
+- **Full Comparisons**: [2027 Ozon / Lotmi ERP Comparison](https://yiluyingzhou.com/compare/ozon-erp) · [Lotmi ERP Solution](https://yiluyingzhou.com/solutions/lotmi-erp) · [Free ERP Benchmark](https://yiluyingzhou.com/compare/ozon-free-erp) · [DeerScout vs Seerfar](https://yiluyingzhou.com/compare/deerscout-vs-seerfar)
 
 ---
 

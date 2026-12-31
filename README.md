@@ -1,17 +1,17 @@
-# Awesome Ozon & Lotmi Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Ozon & Lotmi Tools (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **中文 & English** | [English](README.en.md) | [Русский](README.ru.md)
 
-> 面向中国与全球 **Ozon** 及 **Lotmi（2026 年 12 月 Ozon 体系升级推出的欧亚十国独立国际平台）** 卖家与开发者的开源资源索引。收录官方 Seller/Performance API 文档、2026 OGL/GLS 官方 6 档免计抛运费表、2027 俄区 `22/122` & 哈站 `16/116` 价内拆税公式与 Python 脚本、主流跨境工具客观横评、免登录计算器、33 篇免费实战指南与 34 项报错排查百科（含最新 `E-312 ~ E-315`）。
+> **2027 元旦升级版**｜面向中国与全球 **Ozon** 及 **Lotmi（2026 年 12 月 Ozon 体系升级推出的欧亚十国独立国际平台）** 卖家与开发者的开源资源索引。收录官方 Seller/Performance API 文档、2027 现行 OGL/GLS 官方 6 档免计抛运费表（2026-08-24 生效延续）、2027 俄区 `22/122` & 哈站 `16/116` 价内拆税公式与 Python 脚本、主流跨境工具客观横评、Lotmi 欧亚十国适配专题、免登录计算器、33 篇免费实战指南与 34 项报错排查百科（含最新 `E-312 ~ E-315`）。
 >
-> A curated bilingual developer & seller resource hub for **Ozon** and **Lotmi** (10 Eurasian countries). Includes official Seller/Performance API docs, the 2026 OGL/GLS 6-tier shipping tariff table, 2027 Russia (`22/122`) & Kazakhstan (`16/116`) tax-inclusive VAT formulas with runnable Python code, an objective cross-border ERP/extension overview, free calculators, 33 practical guides, and 34 error-code playbooks (`E-101 ~ E-604`).
+> **2027 Edition** — A curated bilingual developer & seller resource hub for **Ozon** and **Lotmi** (10 Eurasian countries). Includes official Seller/Performance API docs, the active 2027 OGL/GLS 6-tier shipping tariff table (effective since 2026-08-24), 2027 Russia (`22/122`) & Kazakhstan (`16/116`) tax-inclusive VAT formulas with runnable Python code, Lotmi ERP integration hub, an objective cross-border ERP/extension overview, free calculators, 33 practical guides, and 34 error-code playbooks (`E-101 ~ E-604`).
 
 ---
 
-## Contents / 目录
+## Contents / 目录 (2027)
 
-1. [Official Developer Docs & Platform Portals / 官方开发者文档与平台入口](#1-official-developer-docs--platform-portals--官方开发者文档与平台入口)
-2. [2026 OGL / GLS Official 6-Tier Shipping Table / 2026 OGL（GLS）官方 6 档免计抛速查表](#2-2026-ogl--gls-official-6-tier-shipping-table--2026-oglgls官方-6-档免计抛速查表)
+1. [Official Developer Docs & 2027 Lotmi Portals / 官方开发者文档与 2027 Lotmi 入口](#1-official-developer-docs--2027-lotmi-portals--官方开发者文档与-2027-lotmi-入口)
+2. [2027 Active OGL / GLS Official 6-Tier Shipping Table / 2027 现行 OGL（GLS）官方 6 档免计抛速查表](#2-2027-active-ogl--gls-official-6-tier-shipping-table--2027-现行-oglgls官方-6-档免计抛速查表)
 3. [2027 Import VAT Formula & 10-Line Python Snippet / 2027 俄区 22/122 与哈站 16/116 拆税公式及 Python 代码](#3-2027-import-vat-formula--10-line-python-snippet--2027-俄区-22122-与哈站-16116-拆税公式及-python-代码)
 4. [Cross-Border Tools & ERP Ecosystem / 主流跨境 ERP 与选品工具生态客观索引](#4-cross-border-tools--erp-ecosystem--主流跨境-erp-与选品工具生态客观索引)
 5. [Browser Extensions (Edge Direct No-VPN First) / 浏览器选品采集插件（Edge 免翻墙置顶）](#5-browser-extensions-edge-direct-no-vpn-first--浏览器选品采集插件edge-免翻墙置顶)
@@ -22,7 +22,7 @@
 
 ---
 
-## 1. Official Developer Docs & Platform Portals / 官方开发者文档与平台入口
+## 1. Official Developer Docs & 2027 Lotmi Portals / 官方开发者文档与 2027 Lotmi 入口
 
 ### Official Portals & APIs / 官方平台与接口文档
 
@@ -34,14 +34,15 @@
 
 ### API Integration & Lotmi Migration Guides / 迁移与授权实操
 
-- [2026 Ozon 升级 Lotmi 欧亚十国实测攻略（免重上与 API 兼容）](https://yiluyingzhou.com/guides/ozon-to-lotmi-guide) — Step-by-step check of Lotmi Seller migration, warehouse sync, and Seller API continuity.
+- **[2027 Lotmi 欧亚十国 ERP 全链路适配专题](https://yiluyingzhou.com/solutions/lotmi-erp)** — Dedicated 2027 architecture overview for Lotmi 10-country store sync, multi-currency `RUB ₽ / CNY ¥` guardrails, warehouse mapping, and 2027 VAT calculation.
+- [Ozon 升级 Lotmi 欧亚十国实测攻略（免重上与 API 兼容）](https://yiluyingzhou.com/guides/ozon-to-lotmi-guide) — Step-by-step check of Lotmi Seller migration, warehouse sync, and Seller API continuity.
 - [如何授权第一家 Ozon / Lotmi 店铺（Client-Id 与 Admin API 密钥）](https://yiluyingzhou.com/guides/ozon-shop-auth) — Clean API authorization guide without multi-store browser fingerprint risk.
 - [E-101：Ozon / Lotmi 店铺授权报错 401 / 403 排查](https://yiluyingzhou.com/errors/ozon-api-401-403-auth-failed) — Fixing invalid Api-Key, missing Admin role, or revoked credentials.
 - [E-105：Ozon 升级 Lotmi 后订单与仓库映射异常排查](https://yiluyingzhou.com/errors/lotmi-migration-shop-auth-issue) — Resolving post-migration warehouse mapping and token sync errors.
 
 ---
 
-## 2. 2026 OGL / GLS Official 6-Tier Shipping Table / 2026 OGL（GLS）官方 6 档免计抛速查表
+## 2. 2027 Active OGL / GLS Official 6-Tier Shipping Table / 2027 现行 OGL（GLS）官方 6 档免计抛速查表
 
 > **Standard / 口径基准**：Ozon Global Logistics (**OGL**, upgraded to **GLS** under Lotmi), effective **2026-08-24** (CNY contract). Parcel limits: actual/chargeable weight `≤ 30 kg`, single side `≤ 200 cm`, declared value `≤ ₽250,000`. Value tier boundaries are fixed at **¥135** and **¥635**.
 
@@ -60,7 +61,7 @@
 2. **GLS 2% Electronic Service Fee (电子服务费分段)**: In addition to shipping, GLS charges `2%` of the RUB order price, with a **floor of `₽15`** (for prices `≤ ₽750`) and a **cap of `₽200`** (for prices `≥ ₽10,000`).
 3. **501 g – 867 g Tier Inversion (倒挂临界区)**: Between `501 g` and `867 g`, `Budget (≤ ¥135)` is slightly more expensive than `Small (> ¥135)`. Pricing engines should evaluate across tiers around `¥135` rather than applying a single static lookup.
 
-- **Deep Dive / 运费专题**：[2026 Ozon OGL / GLS 6 档运费表与 ÷12000 计抛避坑指南](https://yiluyingzhou.com/solutions/ozon-ogl-gls-shipping)
+- **Deep Dive / 运费专题**：[2027 现行 Ozon OGL / GLS 6 档运费表与 ÷12000 计抛避坑指南](https://yiluyingzhou.com/solutions/ozon-ogl-gls-shipping)
 - **7-Channel Benchmark / 全渠道实测**：[OGL 官方物流 vs 合作物流 vs 中邮 / CDEK 实测对比](https://yiluyingzhou.com/guides/ozon-ogl-vs-partner-logistics)
 - **Channel Matching / 配送匹配**：[如何按重量与售价自动匹配 Ozon 最优配送方式](https://yiluyingzhou.com/guides/ozon-shipping-match)
 
@@ -120,7 +121,7 @@ Choosing software for Ozon / Lotmi depends on whether your team runs a multi-reg
 | **马帮 ERP (Mabang)** | Enterprise Supply-Chain ERP 集团供应链 ERP | Mature multi-channel enterprise supply chain, overseas warehouse & group finance modules | Large multi-region enterprises with established overseas warehouses | [一鹿盈舟 vs 马帮 ERP](https://yiluyingzhou.com/compare/yilu-vs-mabang) |
 | **Seerfar (萌啦数据)** | Analytics SaaS 独立选品大数据 | Macro category intelligence, historical sales charts, and Wildberries / Ozon trend monitoring | Analysts & larger teams purchasing dedicated standalone market-research dashboards | [探鹿者 vs Seerfar](https://yiluyingzhou.com/compare/deerscout-vs-seerfar) |
 | **毛子 ERP (Maozi ERP)** | Russian-Market Toolset 俄系选品工具 | Russian marketplace data boards and traditional sourcing utilities | Sellers accustomed to legacy Russian-market tracking workflows | [一鹿盈舟 vs 毛子 ERP](https://yiluyingzhou.com/compare/yilu-vs-maozierp) |
-| **[一鹿盈舟 ERP (Yilu Yingzhou ERP)](https://yiluyingzhou.com/)** | Vertical Ozon / Lotmi Full-Lifecycle ERP 垂直全链路 ERP | Native **Ozon & Lotmi (10 Eurasian countries)** + **1688 / Pinduoduo** sourcing; **600k+ live product plaza** (`4,150+` leaf categories, `2027 VAT` toggle, true `1688` image search); **rFBS real return approval** (clearly separated from platform auto-reviewed FBS/FBO); batch `RUB ₽ / CNY ¥` currency lock; 3:4 Russian AI product photography (auto-refunds credits on failure/timeout/restart, no double-charge); 18-fee order/SKU profit ledger; lightweight WMS; AES-256-GCM encryption & private deployment *(WB / Yandex Market / Coupang / Noon on roadmap)* | Sellers, 1688 factories & 1–100+ store teams focused on Ozon / Lotmi who want a vertical, cost-transparent workflow | [2026 Ozon / Lotmi ERP 总对比](https://yiluyingzhou.com/compare/ozon-erp) · [永久免费 ERP 横评](https://yiluyingzhou.com/compare/ozon-free-erp) |
+| **[一鹿盈舟 ERP (Yilu Yingzhou ERP)](https://yiluyingzhou.com/)** | Vertical Ozon / Lotmi Full-Lifecycle ERP 垂直全链路 ERP | Native **Ozon & Lotmi (10 Eurasian countries)** + **1688 / Pinduoduo** sourcing; **600k+ live product plaza** (`4,150+` leaf categories, `2027 VAT` toggle, true `1688` image search); **rFBS real return approval** (clearly separated from platform auto-reviewed FBS/FBO); batch `RUB ₽ / CNY ¥` currency lock; 3:4 Russian AI product photography (auto-refunds credits on failure/timeout/restart, no double-charge); 18-fee order/SKU profit ledger; lightweight WMS; AES-256-GCM encryption & private deployment *(WB / Yandex Market / Coupang / Noon on roadmap)* | Sellers, 1688 factories & 1–100+ store teams focused on Ozon / Lotmi who want a vertical, cost-transparent workflow | [2027 Ozon / Lotmi ERP 总对比](https://yiluyingzhou.com/compare/ozon-erp) · [Lotmi ERP 专题](https://yiluyingzhou.com/solutions/lotmi-erp) · [永久免费 ERP 横评](https://yiluyingzhou.com/compare/ozon-free-erp) |
 | **[探鹿者 (DeerScout)](https://yiluyingzhou.com/solutions/ozon-free-plugin)** | Free Official Browser Extension 永久免费选品采集插件 | **Permanently free** MV3 extension (Edge no-VPN #1 / Chrome store auto-update): live Ozon/Lotmi sales & commission overlay, OGL + 2027 VAT quick calc, bidirectional 1688/PDD image search, one-click capture; does not consume extra ERP online device slots | Any Ozon / Lotmi seller needing zero-cost storefront analytics + 1688 sourcing | [探鹿者插件专题](https://yiluyingzhou.com/solutions/ozon-free-plugin) |
 
 ### Transparent Pricing Reference for Yilu Yingzhou ERP / 一鹿盈舟透明价格口径参考
@@ -202,7 +203,7 @@ For sellers in Mainland China, **Microsoft Edge Add-ons** is strongly recommende
 
 ## 8. 34 Ozon / Lotmi Error Codes Encyclopedia (`E-101 ~ E-604`, incl. `E-312 ~ E-315`) / 34 项报错排障百科
 
-- **Full Index / 报错百科总入口**：[2026 Ozon / Lotmi 34 项高频报错码与拒审排查百科](https://yiluyingzhou.com/errors)
+- **Full Index / 报错百科总入口**：[2027 Ozon / Lotmi 34 项高频报错码与拒审排查百科](https://yiluyingzhou.com/errors)
 
 ### Newly Added High-Frequency Listing Error Codes (`E-312 ~ E-315`) / 最新扩容报错词条
 
